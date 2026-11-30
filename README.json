@@ -271,10 +271,10 @@
             "language": "Python",
             "license": "GPL-2.0",
             "last_commit": "2026-11-29T17:53:02Z",
-            "open_issues": 143,
+            "open_issues": 145,
             "owner": "secdev",
             "repo": "scapy",
-            "stars": 12719,
+            "stars": 12720,
             "topics": [
               "network",
               "network-analysis",
@@ -359,7 +359,7 @@
             "open_issues": 5,
             "owner": "zombieCraig",
             "repo": "uds-server",
-            "stars": 366,
+            "stars": 367,
             "topics": []
           },
           "first_seen": "2026-08-28T21:14:48.873Z"
@@ -682,7 +682,7 @@
             "id": 1312356978,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-26T22:53:54Z",
+            "last_commit": "2026-11-30T10:14:34Z",
             "open_issues": 0,
             "owner": "NobseVomBerg",
             "repo": "CANopen-Bench",
@@ -772,11 +772,11 @@
                 "id": 72764246,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T15:25:49Z",
-                "open_issues": 1,
+                "last_commit": "2026-11-30T11:37:24Z",
+                "open_issues": 7,
                 "owner": "cedricp",
                 "repo": "ddt4all",
-                "stars": 1962,
+                "stars": 1964,
                 "topics": [
                   "can-bus",
                   "ecu",
@@ -826,11 +826,11 @@
                 "id": 968274860,
                 "language": "Rust",
                 "license": "GPL-3.0",
-                "last_commit": "2026-09-10T17:17:26Z",
-                "open_issues": 9,
+                "last_commit": "2026-11-30T20:52:55Z",
+                "open_issues": 6,
                 "owner": "provrb",
                 "repo": "obdium",
-                "stars": 503,
+                "stars": 509,
                 "topics": [
                   "automotive",
                   "car-diagnostics",
@@ -1010,7 +1010,7 @@
                 "open_issues": 8,
                 "owner": "pylessard",
                 "repo": "python-udsoncan",
-                "stars": 747,
+                "stars": 748,
                 "topics": [
                   "14229",
                   "15765",
@@ -1113,11 +1113,11 @@
                 "id": 99276479,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-10T20:49:43Z",
+                "last_commit": "2026-11-29T22:38:43Z",
                 "open_issues": 2,
                 "owner": "pylessard",
                 "repo": "python-can-isotp",
-                "stars": 317,
+                "stars": 318,
                 "topics": [
                   "15765",
                   "automotive",
@@ -1686,7 +1686,7 @@
                 "open_issues": 63,
                 "owner": "linux-can",
                 "repo": "can-utils",
-                "stars": 2977,
+                "stars": 2978,
                 "topics": [
                   "automotive",
                   "can-bus",
@@ -1712,7 +1712,7 @@
                 "open_issues": 63,
                 "owner": "linux-can",
                 "repo": "can-utils",
-                "stars": 2977,
+                "stars": 2978,
                 "topics": [
                   "automotive",
                   "can-bus",
@@ -1805,10 +1805,10 @@
                 "language": "C++",
                 "license": "MPL-2.0",
                 "last_commit": "2026-11-28T21:32:22Z",
-                "open_issues": 18,
+                "open_issues": 19,
                 "owner": "PlotJuggler",
                 "repo": "PlotJuggler",
-                "stars": 6352,
+                "stars": 6358,
                 "topics": [
                   "chart",
                   "csv",
@@ -1843,7 +1843,7 @@
                 "open_issues": 287,
                 "owner": "collin80",
                 "repo": "SavvyCAN",
-                "stars": 1954,
+                "stars": 1959,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:14:48.873Z"
@@ -1911,7 +1911,7 @@
                 "open_issues": 57,
                 "owner": "ecubus",
                 "repo": "EcuBus-Pro",
-                "stars": 916,
+                "stars": 917,
                 "topics": [
                   "can",
                   "cantp",
@@ -2587,7 +2587,7 @@
                 "id": 1243250233,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T22:44:16Z",
+                "last_commit": "2026-11-30T22:38:31Z",
                 "open_issues": 3,
                 "owner": "philipkocanda",
                 "repo": "canair",
@@ -2706,11 +2706,11 @@
                 "id": 69090889,
                 "language": "Python",
                 "license": "LGPL-3.0",
-                "last_commit": "2026-11-29T01:12:50Z",
-                "open_issues": 263,
+                "last_commit": "2026-11-30T23:12:07Z",
+                "open_issues": 258,
                 "owner": "hardbyte",
                 "repo": "python-can",
-                "stars": 1627,
+                "stars": 1628,
                 "topics": [
                   "can-bus",
                   "python"
@@ -4153,7 +4153,7 @@
                 "open_issues": 13,
                 "owner": "Alia5",
                 "repo": "PiCCANTE",
-                "stars": 107,
+                "stars": 106,
                 "topics": [
                   "2040",
                   "2350",
@@ -5722,7 +5722,7 @@
                 "open_issues": 0,
                 "owner": "limiter121",
                 "repo": "esp32-obd2-emulator",
-                "stars": 504,
+                "stars": 506,
                 "topics": [
                   "can",
                   "car",
@@ -5753,7 +5753,7 @@
                 "open_issues": 47,
                 "owner": "collin80",
                 "repo": "ESP32RET",
-                "stars": 428,
+                "stars": 429,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:14:48.873Z"
@@ -6302,7 +6302,7 @@
             "open_issues": 2,
             "owner": "iDoka",
             "repo": "awesome-automotive-can-id",
-            "stars": 1037,
+            "stars": 1038,
             "topics": [
               "automotive",
               "automotive-security",
@@ -6373,7 +6373,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T18:50:48.993Z",
+    "last_updated": "2026-11-30T23:38:38.972Z",
     "original_repository_info": {
       "archived": false,
       "description": ":articulated_lorry: Awesome CAN bus tools, hardware and resources for Cyber Security Researchers, Reverse Engineers, and Automotive Electronics Enthusiasts.",
@@ -6382,10 +6382,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-11-16T21:47:33Z",
-      "open_issues": 6,
+      "open_issues": 8,
       "owner": "iDoka",
       "repo": "awesome-canbus",
-      "stars": 3591,
+      "stars": 3593,
       "topics": [
         "automotive",
         "automotive-security",
